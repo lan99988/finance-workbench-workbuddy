@@ -1,0 +1,1 @@
+{"name":"private-finance-center","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs workbuddy/test/*.test.mjs","build":"node scripts/build.mjs"},"dependencies":{"@xmldom/xmldom":"0.9.12","fflate":"0.8.2","parse5":"8.0.0","postal-mime":"4.2.1","unpdf":"2.2.3"}}

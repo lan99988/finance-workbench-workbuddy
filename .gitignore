@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.sites-runtime/
+*.log
+.gstack/
+
+# Local native CLI verification artifacts
+life-field-guide-input.json
+*.manifest.json
+*.ndjson
+
+real-analysis-input.json
+life-qa-recovery.json
+
+# Deployment bindings, credentials, and imported material
+.openai/hosting.json
+.workbuddy/
+*.private.json
+*.dpapi
+*.pem
+*.key
+*.sqlite*
+*.db
+*.csv
+*.xlsx
+*.pdf
+*.eml
+*.zip
+imports/
+backups/
